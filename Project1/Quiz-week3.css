@@ -1,0 +1,65 @@
+body{
+    background-color: #ededed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.boxluar {
+    background-color: white; 
+    height: 300px; 
+    width: 1250px; 
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxdalam {
+    margin-left: 25px;
+    width: 350px
+}
+
+h3{
+    padding-left: 10px;
+    color: #101857;
+    font-family: Arial;
+}
+
+p{
+    color: 
+    padding-left: 10px;
+    font-family: Arial;
+}
+
+.pic{
+    width: 40px;
+    height: 40px;
+}
+
+h1{
+    color: #F76868;
+    padding-left: 10px;
+    font-family: 'Montserrat';
+}
+
+.boxluar2 {
+    background-color: white; 
+    height: 300px; 
+    width: 950px; 
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.boxdalam2 {
+    background-color: #faf8f8;
+    padding-left: 25px;
+    margin-right: 10px;
+    width: 250px;
+    height: 250px;
+}
